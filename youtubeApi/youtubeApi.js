@@ -1,4 +1,4 @@
-const API_KEY = "AIzaSyCH7EmR8WTgnMs_OXmSAU6Gmbh2f6tMhJ4";
+const API_KEY = "WRITE_YOUR_API_KEY_HERE";
 const V3_ENDPOINT = "https://www.googleapis.com/youtube/v3";
 
 function extractChannelInfo(url) {
