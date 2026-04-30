@@ -1,5 +1,4 @@
 # YT-DLP Library: The Ultimate Command Generator
-[![Ask DeepWiki](https://devin.ai/assets/askdeepwiki.png)](https://deepwiki.com/abod-ogc/yt-dlp-library)
 
 YT-DLP Library is a front-end web application designed to simplify the process of downloading media from YouTube. It allows you to organize your favorite YouTube channels into categories, browse their latest videos, and instantly generate `yt-dlp` download commands with customizable quality settings. All your data is stored locally in your browser, ensuring privacy and ease of use without needing a backend server.
 
